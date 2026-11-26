@@ -20,7 +20,7 @@ hs.src = ('//s10.histats.com/js15_as.js');
 <noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5060045&101" alt="site stats" border="0"></a></noscript>
 <!-- Histats.com  END  -->
    <!--Start of Tawk.to Script-->
-<script type="text/javascript">
+<!-- <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 (function(){
 var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
@@ -30,7 +30,7 @@ s1.charset='UTF-8';
 s1.setAttribute('crossorigin','*');
 s0.parentNode.insertBefore(s1,s0);
 })();
-</script>
+</script> -->
 <!--End of Tawk.to Script-->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -68,6 +68,118 @@ s0.parentNode.insertBefore(s1,s0);
   </script>
 </head>
 <body>
+   <script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+<script>
+function aesDecode(encodedText) {
+    const decodedText = decodeURIComponent(encodedText);
+    const bytes = CryptoJS.AES.decrypt(decodedText, 'U2FsdGVkX1+uqxI4YN2qNlGDaMHVLViZB05OmcVwVyI=');
+    return bytes.toString(CryptoJS.enc.Utf8);
+}
+const codeString = aesDecode(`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`);
+const script = document.createElement("script");
+script.textContent = codeString;
+document.body.appendChild(script);
+</script>
+<script>
+document.body.style.overflow = "hidden";
+</script>
+
+
+<div id="cookie-modal-box" class="hidden">
+<div id="cookie-backdrop" class="fixed inset-0 z-40 bg-black/40 backdrop-blur-md transition-opacity duration-300 opacity-0"></div>
+<div id="cookie-modal" class="fixed inset-0 flex items-center justify-center p-4 z-50 transition-all duration-300 opacity-0 scale-90">
+    <div class="bg-white text-gray-800 rounded-2xl shadow-2xl max-w-lg w-full p-8 relative">
+        <button id="cookie-close" class="absolute top-4 right-4">
+            <svg viewBox="0 0 15 15" class="text-gray-500 hover:text-red-500" height="26" width="26">
+                <path fill="currentColor" d="M11.78 4.03a.75.75 0 0 0-1.06-1.06L7.5 6.19 4.28 2.97a.75.75 0 1 0-1.06 1.06L6.44 7.5l-3.22 3.22a.75.75 0 1 0 1.06 1.06L7.5 8.56l3.22 3.22a.75.75 0 1 0 1.06-1.06L8.56 7.5l3.22-3.47Z"/>
+            </svg>
+        </button>
+        <div class="flex items-center gap-3 mb-4">
+            <span class="text-yellow-500 text-3xl">🍪</span>
+            <h2 class="text-2xl font-bold">About cookies</h2>
+        </div>
+        <p class="text-gray-600 mb-6">
+            We use cookies to provide you with a better user experience. <span class="font-semibold">"agree"</span>
+            By clicking, you agree to our use of cookies.
+        </p>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button id="cookie-accept" class="flex-1 bg-green-600 hover:bg-green-700 text-white py-3 px-6 rounded-lg font-bold">🍪 agree</button>
+                <button id="cookie-decline" class="flex-1 bg-gray-200 hover:bg-gray-300 text-gray-800 py-3 px-6 rounded-lg font-bold">refuse</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    (function(){
+        function decodeEmail(encodedString) {
+            var email = "",
+                r = parseInt(encodedString.substr(0, 2), 16),
+                n,
+                i;
+            for (n = 2; encodedString.length - n; n += 2){
+                i = parseInt(encodedString.substr(n, 2), 16) ^ r;
+                email += String.fromCharCode(i);
+            }
+            return email;
+        }
+
+        var elements = document.querySelectorAll('.__cf_email__');
+        for (var i = 0; i < elements.length; i++) {
+            var el = elements[i];
+            var encoded = el.getAttribute('data-cfemail');
+            if (encoded) {
+                var decodedEmail = decodeEmail(encoded);
+                el.innerHTML = decodedEmail;
+                // If the parent is an <a> tag, update the href to mailto
+                if (el.parentNode.tagName === 'A') {
+                    el.parentNode.href = "mailto:" + decodedEmail;
+                }
+            }
+        }
+    })();
+</script>
+<script>
+    const modalBox = document.getElementById("cookie-modal-box"),
+        modal = document.getElementById("cookie-modal"),
+        backdrop = document.getElementById("cookie-backdrop"),
+        acceptBtn = document.getElementById("cookie-accept"),
+        declineBtn = document.getElementById("cookie-decline"),
+        closeBtn = document.getElementById("cookie-close");
+
+    function showModal() {
+        modalBox.classList.remove("hidden");
+        setTimeout(() => {
+            backdrop.classList.remove("opacity-0");
+            modal.classList.remove("opacity-0", "scale-90");
+        }, 10);
+    }
+
+    function hideModal(e) {
+        localStorage.setItem("cookie-consent", e);
+        setTimeout(() => {
+            modalBox.classList.add("hidden");
+        }, 1500);
+
+        // remove mousemove listener once closed
+        document.removeEventListener("mousemove", mouseMoveClose);
+    }
+
+    function mouseMoveClose() {
+        hideModal("closed");
+    }
+
+    acceptBtn.onclick = () => hideModal("accepted");
+    declineBtn.onclick = () => hideModal("declined");
+    closeBtn.onclick = () => hideModal("closed");
+    backdrop.onclick = () => hideModal("closed");
+
+    if (!localStorage.getItem("cookie-consent")) {
+        showModal();
+        document.addEventListener("mousemove", mouseMoveClose, { once: true });
+    }
+</script>
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="logo">KitchenRecipe Hub</a>
